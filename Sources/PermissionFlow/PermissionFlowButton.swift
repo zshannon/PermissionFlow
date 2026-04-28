@@ -36,7 +36,7 @@ public struct PermissionFlowButton: View {
             )
         } label: {
             Label {
-                Text(title ?? LocalizedStringResource(String.LocalizationValue(buttonState.titleKey), locale: locale, bundle: .module))
+                Text(title ?? LocalizedStringResource(String.LocalizationValue(buttonState.titleKey), locale: locale))
             } icon: {
                 Image(systemName: buttonState.systemImage)
                     .foregroundColor(buttonState.isGranted ? .green : .primary)
